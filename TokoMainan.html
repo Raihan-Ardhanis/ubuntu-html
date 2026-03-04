@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🧸 Toko Mainan Ceria - HTML & CSS</title>
+    
+    <style>
+        /* Pengaturan Dasar Halaman */
+        body {
+            font-family: 'Comic Sans MS', cursive, sans-serif; /* Font yang lebih ceria */
+            background-color: #ffe0f0; /* Latar belakang pink muda */
+            margin: 0;
+            padding: 0;
+            color: #333;
+            text-align: center;
+        }
+
+        /* Header (Bagian Atas Halaman) */
+        header {
+            background-color: #66ffb3; /* Warna pink cerah */
+            color: white;
+            padding: 20px 0;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+            text-shadow: 2px 2px #ff4d4d; /* Efek bayangan pada teks */
+        }
+
+        /* Konten Utama */
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 30px auto;
+            padding: 20px;
+            background-color: #ffffff; /* Kotak utama putih */
+            border-radius: 15px;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+        }
+
+        /* Bagian Produk (Menggunakan Flexbox/Grid untuk Tata Letak) */
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* Responsive Grid */
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .product-card {
+            background-color: #f7f7f7;
+            border: 2px solid #ffaa00; /* Border warna kuning cerah */
+            border-radius: 10px;
+            padding: 15px;
+            transition: transform 0.3s ease-in-out;
+        }
+
+        .product-card:hover {
+            transform: scale(1.05) rotate(1deg); /* Efek sedikit goyang saat di-hover */
+            box-shadow: 0 0 15px #ffaa00;
+        }
+
+        .product-card h3 {
+            color: #00bfff; /* Warna biru muda untuk nama produk */
+            font-size: 1.5em;
+            margin-top: 5px;
+        }
+
+        .product-card p {
+            font-weight: bold;
+            color: #ff4d4d; /* Warna merah cerah untuk harga */
+            font-size: 1.2em;
+        }
+
+        /* Tombol Beli */
+        .buy-button {
+            background-color: #66cc66; /* Hijau */
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin-top: 10px;
+            transition: background-color 0.2s;
+        }
+
+        .buy-button:hover {
+            background-color: #44aa44;
+        }
+
+        /* Placeholder Gambar */
+        .image-placeholder {
+            height: 150px;
+            background-color: #cccccc;
+            border-radius: 5px;
+            margin-bottom: 10px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 3em;
+            color: #999;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>🎁 Toko Mainan Ajaib 🚀</h1>
+        <p>Temukan kebahagiaan dan keceriaan di setiap sudut!</p>
+    </header>
+
+    <div class="container">
+        <h2>Produk Unggulan Hari Ini</h2>
+        
+        <div class="product-grid">
+            
+            <div class="product-card">
+                <div class="image-placeholder">🧸</div>
+                <h3>Boneka Teddy Lucu</h3>
+                <p>Rp 95.000</p>
+                <button class="buy-button">Beli Sekarang!</button>
+            </div>
+            
+            <div class="product-card">
+                <div class="image-placeholder">🚗</div>
+                <h3>Mobil Balap Merah</h3>
+                <p>Rp 120.000</p>
+                <button class="buy-button">Beli Sekarang!</button>
+            </div>
+            
+            <div class="product-card">
+                <div class="image-placeholder">🧩</div>
+                <h3>Puzzle Edukasi 100 Pcs</h3>
+                <p>Rp 50.000</p>
+                <button class="buy-button">Beli Sekarang!</button>
+            </div>
+
+            <div class="product-card">
+                <div class="image-placeholder">🤖</div>
+                <h3>Robot Transformer</h3>
+                <p>Rp 185.000</p>
+                <button class="buy-button">Beli Sekarang!</button>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
